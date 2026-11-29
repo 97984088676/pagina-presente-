@@ -2,7 +2,7 @@
 
 Uma página especial desenvolvida com muito amor para celebrar os primeiros seis meses de vida da Liz Helena.
 
-O projeto foi criado como uma homenagem à minha filha, reunindo uma cartinha cheia de carinho, contador de tempo, música do Spotify e uma galeria de fotos com momentos especiais. O site também serve de inspiriçao caso queira utilizá-lo ou fazer melhorias.
+O projeto foi criado como uma homenagem à minha filha, reunindo uma cartinha cheia de carinho, contador de tempo, música do Spotify e uma galeria de fotos com momentos especiais. O site também serve de inspiração caso queira utilizá-lo ou fazer melhorias.
 
 ### ✨ Funcionalidades
 - Página inicial personalizada.
