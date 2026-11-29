@@ -19,6 +19,6 @@ O projeto foi criado como uma homenagem à minha filha, reunindo uma cartinha ch
 - Spotify Embed
 - Google Fonts
 
-### 💗 Objetivo
+### Objetivo
 Transformar lembranças especiais em uma experiência digital, registrando um pouquinho do amor e da felicidade que a Liz Helena trouxe para minha vida.
 
